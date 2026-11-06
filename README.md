@@ -35,7 +35,7 @@ Vivaldi, Arc, Yandex. · Works in every Chromium-based browser.
 | მაღაზია | სტატუსი |
 |---|---|
 | [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/mehgilbmgbbcgpmfcdgdmemnmnpkfaom) | **LIVE** — v1.0.0, 2026-09-22 |
-| Chrome Web Store | დაბლოკილია, იხ. `store/CHROME-REGION-REQUEST.md` |
+| Chrome Web Store | განხილვაზე გაგზავნილია, 2026-11-06 (v1.0.1) |
 | [Opera add-ons](https://addons.opera.com/developer/) | ასატვირთია — იხ. `store/LISTING.md` |
 | [GitHub Releases](https://github.com/GIS-GEORGIA/qgis-ge-launcher/releases/latest) | ხელმისაწვდომია ახლავე |
 
@@ -134,20 +134,12 @@ python tools/build.py --check
 `store/LISTING.md`-ში გამზადებულია Partner Center-ის ყველა ველი.
 
 > **Chrome Web Store და საქართველო.** $5-ის გადახდა Google-ის სავაჭრო სისტემაზე
-> გადის, რომლის ქვეყნების სიაში საქართველო არ არის, ამიტომ რეგისტრაცია ვერ
-> სრულდება. Chrome-ის გუნდი
-> [აღიარებს შეზღუდვას](https://groups.google.com/a/chromium.org/g/chromium-extensions/c/FWK5U6_EJr8)
-> და ამბობს, რომ რეგიონებს აფართოებს, თარიღის გარეშე. მანამდე Chrome-ის,
-> Brave-ის, Vivaldi-ის და Arc-ის მომხმარებლებისთვის რჩება GitHub Releases-იდან
-> ჩამოტვირთვა და „Load unpacked“.
+> გადიოდა, სადაც საქართველო თავიდან არ ჩანდა. რეგისტრაცია ახლა დასრულდა და
+> v1.0.1 განხილვაზეა გაგზავნილი. დამტკიცებამდე Chrome-ის, Brave-ის, Vivaldi-ის და
+> Arc-ის მომხმარებლებისთვის რჩება GitHub Releases-იდან ჩამოტვირთვა და „Load unpacked“.
 
-Chrome-ისთვის ორი პარალელური გზაა:
-
-- **`store/CHROME-REGION-REQUEST.md`** — მზა ტექსტი Google-ისთვის, რომ საქართველო
-  მხარდაჭერილ რეგიონებს დაემატოს
-- **`docs/ENTERPRISE.md`** — ჯგუფური პოლიტიკით ცენტრალიზებული დაყენება
-  ხელმოწერილი `.crx`-ითა და `updates.xml`-ით, მაღაზიის გარეშე და ავტომატური
-  განახლებით
+მაღაზიის გარეშე ცენტრალიზებული დაყენებისთვის იხ. **`docs/ENTERPRISE.md`**:
+ჯგუფური პოლიტიკა, ხელმოწერილი `.crx` და `updates.xml`, ავტომატური განახლებით.
 
 ## ლიცენზია · License
 
