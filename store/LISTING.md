@@ -3,6 +3,8 @@
 Paste-ready text for the Microsoft Edge Add-ons, Opera and Chrome Web Store
 dashboards. Keep it in sync with `_locales/*/messages.json`.
 
+**Chrome Web Store:** published at <https://chromewebstore.google.com/detail/jgkiimlahompefhiafnopccehdbmcego>.
+
 **Edge is the primary store**: registration is free, while the Chrome Web Store
 charges a one-time US$5 fee through a payment system that has no Georgia option.
 Fill in the Edge section below first.
@@ -89,6 +91,18 @@ MIT ლიცენზია. კოდი, issue-ები და გამო�
 https://github.com/GIS-GEORGIA/qgis-ge-launcher
 ```
 
+## What's new
+
+**1.1.0**
+
+```
+New default links: spatial.qgis.ge, the GIS OS DOC Android app, the GIS GEORGIA website, GIS Day presentations, and a new GitHub group.
+```
+
+```
+ახალი საწყისი ბმულები: spatial.qgis.ge, Android აპი GIS OS DOC, GIS GEORGIA-ს საიტი, GIS Day პრეზენტაციები და ახალი GitHub ჯგუფი.
+```
+
 ## Category
 
 `Productivity` → `Workflow & Planning`
@@ -141,7 +155,7 @@ That serves the repo locally and drives headless Chrome across
 `dev/shots.html?shot=1..3`, which frames the **real** popup and options pages.
 They are rendered with the example list in `dev/demo-state.json` — twelve
 public, neutral sites (QGIS docs, PostGIS, GDAL, Leaflet, MDN, OpenStreetMap
-and so on) rather than the three shipped defaults, so the screenshots show what
+and so on) rather than the shipped defaults, so the screenshots show what
 a filled-in popup looks like. Nothing from `private/` is ever used.
 
 `dev/shots.html` lays the three shots out at exactly 1280×800 on a branded
@@ -294,7 +308,7 @@ answer "Yes", for a reviewer who asks, or in case the form changes. It is 1838 c
 No credentials, accounts or setup of any kind are needed. The extension has no backend, no sign-in and no server component.
 
 WHAT IT DOES
-Click the toolbar icon, or press Alt+Shift+G, to open the popup. It shows buttons for websites the user has configured; the package ships with three public QGIS GEORGIA sites so the popup is not empty on first run. Clicking a button opens that URL in a tab.
+Click the toolbar icon, or press Alt+Shift+G, to open the popup. It shows buttons for websites the user has configured; the package ships with a short list of public QGIS GEORGIA and community links so the popup is not empty on first run. Clicking a button opens that URL in a tab.
 
 HOW TO TEST
 1. Click any button - the site opens in a new tab.

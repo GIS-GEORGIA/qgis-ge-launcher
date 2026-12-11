@@ -35,8 +35,8 @@ Vivaldi, Arc, Yandex. · Works in every Chromium-based browser.
 | მაღაზია | სტატუსი |
 |---|---|
 | [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/mehgilbmgbbcgpmfcdgdmemnmnpkfaom) | **LIVE** — v1.0.0, 2026-09-22 |
-| Chrome Web Store | განხილვაზე გაგზავნილია, 2026-11-06 (v1.0.1) |
-| [Opera add-ons](https://addons.opera.com/developer/) | ასატვირთია — იხ. `store/LISTING.md` |
+| [Chrome Web Store](https://chromewebstore.google.com/detail/jgkiimlahompefhiafnopccehdbmcego) | **LIVE** |
+| [Opera add-ons](https://addons.opera.com/developer/) | მოდერაციაზე გაგზავნილია, 2026-09-22 |
 | [GitHub Releases](https://github.com/GIS-GEORGIA/qgis-ge-launcher/releases/latest) | ხელმისაწვდომია ახლავე |
 
 ### ხელით (დეველოპერის რეჟიმი) · Manually (developer mode)
@@ -53,9 +53,24 @@ python tools/build.py
 
 ZIP თავად საჭიროა მხოლოდ მაღაზიაში ასატვირთად.
 
+## საწყისი ბმულები · Default links
+
+| ჯგუფი · Group | ბმულები · Links |
+|---|---|
+| qgis.ge | [qgis.ge](https://qgis.ge/) · [plugins.qgis.ge](https://plugins.qgis.ge/) · [osdoc.qgis.ge](https://osdoc.qgis.ge/) · [spatial.qgis.ge](https://spatial.qgis.ge/) |
+| პროექტები · Projects | [GIS OS DOC (Google Play)](https://play.google.com/store/apps/details?id=com.gisosdoc) · [GIS GEORGIA](https://gis-georgia.github.io/gis-georgia-site/) · [GIS Day](https://github.com/GIS-Edu-Georgia/gis-day) |
+| GitHub | [GIS-GEORGIA](https://github.com/GIS-GEORGIA) · [GIS-Edu-Georgia](https://github.com/GIS-Edu-Georgia) · [kapo-Toolkits](https://github.com/kapo-Toolkits) · [Georgian-Cartographers-Association](https://github.com/Georgian-Cartographers-Association) |
+
+ახალი საწყისი ბმულები ჩანს ახალ დაყენებაზე. ვისაც სია უკვე რედაქტირებული აქვს,
+თავისი სია რჩება; ახლის მისაღებად options-გვერდზე **Restore defaults** (ეს საკუთარ
+ცვლილებებს შლის, ამიტომ ჯერ **Export (JSON)**).
+
+New defaults appear on a fresh install. An edited list is never overwritten; use
+**Restore defaults** to get them (export your own list first).
+
 ## საჯარო და პირადი ბმულები · Public and private links
 
-`src/defaults.js` განზრახ მოკლეა — მასში მხოლოდ საჯარო QGIS GEORGIA-ს ბმულებია,
+`src/defaults.js`-ში მხოლოდ საჯარო ბმულებია,
 რადგან სწორედ ეს ჩანს მაღაზიიდან დამყენებელთან.
 
 პირადი ბმულები ცალკე დევს, `private/` საქაღალდეში, რომელიც `.gitignore`-შია და
@@ -69,7 +84,7 @@ ZIP თავად საჭიროა მხოლოდ მაღაზი�
 `private/` საქაღალდის გარეშეც (სუფთა clone, CI) შემოწმება უბრალოდ გამოტოვდება და
 აგება ნორმალურად გაგრძელდება. დეტალები — `private/README.md`.
 
-`src/defaults.js` deliberately ships only public QGIS GEORGIA links, because that
+`src/defaults.js` deliberately ships only public links, because that
 is what someone installing from the store sees. Personal links live in the
 git-ignored, never-packaged `private/` folder and are imported once from the
 options page; `tools/build.py` fails the build if one ever leaks back into the
@@ -125,18 +140,13 @@ python tools/build.py --check
 ## გამოშვება · Release
 
 1. აწიეთ `version` `manifest.json`-ში.
-2. `git tag v1.0.1 && git push --tags` — GitHub Actions ააწყობს ZIP-ს და მიაბამს release-ს.
+2. `git tag v<version> && git push --tags` — GitHub Actions ააწყობს ZIP-ს და მიაბამს release-ს.
 3. ატვირთეთ ZIP:
    - [Microsoft Edge Add-ons](https://partner.microsoft.com/dashboard/microsoftedge) — უფასო, **მთავარი მაღაზია**
    - [Opera add-ons](https://addons.opera.com/developer/) — უფასო
    - [Chrome Web Store](https://chrome.google.com/webstore/devconsole) — ერთჯერადი $5
 
 `store/LISTING.md`-ში გამზადებულია Partner Center-ის ყველა ველი.
-
-> **Chrome Web Store და საქართველო.** $5-ის გადახდა Google-ის სავაჭრო სისტემაზე
-> გადიოდა, სადაც საქართველო თავიდან არ ჩანდა. რეგისტრაცია ახლა დასრულდა და
-> v1.0.1 განხილვაზეა გაგზავნილი. დამტკიცებამდე Chrome-ის, Brave-ის, Vivaldi-ის და
-> Arc-ის მომხმარებლებისთვის რჩება GitHub Releases-იდან ჩამოტვირთვა და „Load unpacked“.
 
 მაღაზიის გარეშე ცენტრალიზებული დაყენებისთვის იხ. **`docs/ENTERPRISE.md`**:
 ჯგუფური პოლიტიკა, ხელმოწერილი `.crx` და `updates.xml`, ავტომატური განახლებით.
