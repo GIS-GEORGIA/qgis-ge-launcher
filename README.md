@@ -112,6 +112,7 @@ tools/
   make_icons.py        ხატულების გენერაცია (Pillow)
   make_dev_pages.py    dev/ გვერდების რეგენერაცია src/-იდან
   make_screenshots.py  სქრინშოტები — 1280×800 და Opera-ს 612×408
+  publish.py           ატვირთვა Chrome / Edge მაღაზიებში
   make_crx.py          ხელმოწერილი .crx + updates.xml (ცენტრალიზებული დაყენება)
 ```
 
@@ -141,7 +142,9 @@ python tools/build.py --check
 
 1. აწიეთ `version` `manifest.json`-ში.
 2. `git tag v<version> && git push --tags` — GitHub Actions ააწყობს ZIP-ს და მიაბამს release-ს.
-3. ატვირთეთ ZIP:
+3. Chrome-სა და Edge-ზე ZIP ავტომატურად იტვირთება, თუ secret-ები შევსებულია
+   (იხ. [`docs/PUBLISHING.md`](docs/PUBLISHING.md)). Opera-ზე, ან secret-ების
+   გარეშე, ატვირთეთ ხელით:
    - [Microsoft Edge Add-ons](https://partner.microsoft.com/dashboard/microsoftedge) — უფასო, **მთავარი მაღაზია**
    - [Opera add-ons](https://addons.opera.com/developer/) — უფასო
    - [Chrome Web Store](https://chrome.google.com/webstore/devconsole) — ერთჯერადი $5
